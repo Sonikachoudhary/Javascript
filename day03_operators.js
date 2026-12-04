@@ -8,8 +8,8 @@ console.log("Division:", a / b );
 console.log("Reminder:", a % b );
 
 //Comparision Operators
-console.log("a is greater:", a>b );
-console.log("a is equal to b", a === b);
+console.log("a is Greater:", a>b );
+console.log("a is Equal to b", a === b);
 
 //Logical Operators
 console.log("Both conditions:", a>10 && b<10);
