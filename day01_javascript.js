@@ -1,6 +1,6 @@
 let name = "Sonika";
 let age = 20;
-let course = "IT";
+let course = "Information Technology";
 let skills = "C CPP and HTML CSS";
 
 console.log("My name is " + name);
