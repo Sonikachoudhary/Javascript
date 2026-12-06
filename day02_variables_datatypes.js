@@ -2,7 +2,7 @@
 
 // Variables
 let name = "Monika";
-let age = 20;
+let age = 24;
 const college = "Government Engineering College Ajmer";
 
 // Different Data Types
