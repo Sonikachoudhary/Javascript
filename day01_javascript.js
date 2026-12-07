@@ -1,4 +1,4 @@
-let name = "Sonika";
+let name = "Sonika Choudhary";
 let age = 20;
 let course = "Information Technology";
 let skills = "C CPP and HTML CSS";
