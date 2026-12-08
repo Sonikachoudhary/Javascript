@@ -1,4 +1,4 @@
-let a = 20;
+let a = 40;
 let b = 5;
 //Arithmetic operators
 console.log("Addition:", a + b );
