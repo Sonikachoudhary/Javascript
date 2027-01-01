@@ -1,9 +1,9 @@
 let age = 20;
 
 if (age >= 18) {
-    console.log("You are an Adult person");
+    console.log("You are an adult person");
 } else {
-    console.log("You are a Minor person");
+    console.log("You are a minor person");
 }
 
 let marks = 78;
